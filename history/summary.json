@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 251,
-    "timeDay": 152,
-    "timeWeek": 193,
-    "timeMonth": 220,
+    "timeDay": 191,
+    "timeWeek": 199,
+    "timeMonth": 219,
     "timeYear": 263,
     "dailyMinutesDown": {
       "2026-04-23": 68,
@@ -32,9 +32,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 205,
-    "timeDay": 148,
-    "timeWeek": 246,
-    "timeMonth": 196,
+    "timeDay": 214,
+    "timeWeek": 257,
+    "timeMonth": 198,
     "timeYear": 200,
     "dailyMinutesDown": {
       "2026-02-04": 24,
@@ -47,7 +47,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/h.liyaodong.com.ico",
     "slug": "movie",
     "status": "down",
-    "uptime": "43.42%",
+    "uptime": "43.39%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -58,7 +58,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 269,
+      "2026-12-22": 351,
+      "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -421,8 +422,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   }
 ]
